@@ -1,0 +1,19 @@
+{
+    "name": "Ocean Breeze",
+    "author": "dotHP",
+    "colors": {
+        "background": "#022131",
+        "text": "#8ecae6",
+        "keyword": "#219ebc",
+        "function": "#fb8500",
+        "string": "#ffb703",
+        "comment": "#5a6c73",
+        "number": "#ffb703",
+        "operator": "#8ecae6",
+        "variable": "#fb8500",
+        "attribute": "#219ebc",
+        "cursor": "#8ecae6",
+        "selection": "#03506a",
+        "lineNumber": "#334a5a"
+    }
+}

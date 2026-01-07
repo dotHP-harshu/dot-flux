@@ -1,0 +1,19 @@
+{
+    "name": "Rustic Beige",
+    "author": "dotHP",
+    "colors": {
+        "background": "#212806",
+        "text": "#283618",
+        "keyword": "#d4a373",
+        "function": "#faedcd",
+        "string": "#fefae0",
+        "comment": "#7a7a6a",
+        "number": "#d4a373",
+        "operator": "#e9edc9",
+        "variable": "#faedcd",
+        "attribute": "#d4a373",
+        "cursor": "#283618",
+        "selection": "#e9edc9",
+        "lineNumber": "#a3a38a"
+    }
+}

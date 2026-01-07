@@ -1,0 +1,135 @@
+[
+    {
+        "name": "Rustic Beige",
+        "author": "dotHP",
+        "colors": {
+            "background": "#ccd5ae",
+            "text": "#283618",
+            "keyword": "#d4a373",
+            "function": "#faedcd",
+            "string": "#fefae0",
+            "comment": "#7a7a6a",
+            "number": "#d4a373",
+            "operator": "#e9edc9",
+            "variable": "#faedcd",
+            "attribute": "#d4a373",
+            "cursor": "#283618",
+            "selection": "#e9edc9",
+            "lineNumber": "#a3a38a"
+        }
+    },
+    {
+        "name": "Cotton Candy",
+        "author": "dotHP",
+        "colors": {
+            "background": "#cdb4db",
+            "text": "#ffafcc",
+            "keyword": "#ffc8dd",
+            "function": "#a2d2ff",
+            "string": "#bde0fe",
+            "comment": "#8a7a8a",
+            "number": "#ffafcc",
+            "operator": "#a2d2ff",
+            "variable": "#ffc8dd",
+            "attribute": "#bde0fe",
+            "cursor": "#ffafcc",
+            "selection": "#bde0fe",
+            "lineNumber": "#9a8ca2"
+        }
+    },
+    {
+        "name": "Ocean Breeze",
+        "author": "dotHP",
+        "colors": {
+            "background": "#023047",
+            "text": "#8ecae6",
+            "keyword": "#219ebc",
+            "function": "#fb8500",
+            "string": "#ffb703",
+            "comment": "#5a6c73",
+            "number": "#ffb703",
+            "operator": "#8ecae6",
+            "variable": "#fb8500",
+            "attribute": "#219ebc",
+            "cursor": "#8ecae6",
+            "selection": "#03506a",
+            "lineNumber": "#334a5a"
+        }
+    },
+    {
+        "name": "Earthy Green",
+        "author": "dotHP",
+        "colors": {
+            "background": "#283618",
+            "text": "#fefae0",
+            "keyword": "#606c38",
+            "function": "#dda15e",
+            "string": "#bc6c25",
+            "comment": "#7a845a",
+            "number": "#dda15e",
+            "operator": "#a3b18a",
+            "variable": "#fefae0",
+            "attribute": "#bc6c25",
+            "cursor": "#fefae0",
+            "selection": "#606c38",
+            "lineNumber": "#4a5a32"
+        }
+    },
+    {
+        "name": "Inferno Glow",
+        "author": "dotHP",
+        "colors": {
+            "background": "#1a0f0f",
+            "text": "#f8d9d9",
+            "keyword": "#ff7d7d",
+            "function": "#ff9a63",
+            "string": "#ffd37d",
+            "comment": "#5c4a4a",
+            "number": "#ffb86c",
+            "operator": "#ff9ac1",
+            "variable": "#ffe6d9",
+            "attribute": "#f9e79f",
+            "cursor": "#ffe6d9",
+            "selection": "#2a1f1f",
+            "lineNumber": "#3f2f2f"
+        }
+    },
+    {
+        "name": "Glacier Blue",
+        "author": "dotHP",
+        "colors": {
+            "background": "#0f1a2a",
+            "text": "#d9e6f8",
+            "keyword": "#7db9ff",
+            "function": "#63d4ff",
+            "string": "#a2f7f7",
+            "comment": "#5c6b73",
+            "number": "#79c8f2",
+            "operator": "#63f2d6",
+            "variable": "#d9f7ff",
+            "attribute": "#f9e79f",
+            "cursor": "#d9f7ff",
+            "selection": "#1f2a3d",
+            "lineNumber": "#3f4a52"
+        }
+    },
+    {
+        "name": "Forest Glow",
+        "author": "dotHP",
+        "colors": {
+            "background": "#1a1f1a",
+            "text": "#d9f0d9",
+            "keyword": "#9be79b",
+            "function": "#6bd4a3",
+            "string": "#a8f7a2",
+            "comment": "#5c6b5c",
+            "number": "#f2c879",
+            "operator": "#7be3d6",
+            "variable": "#f7d9d9",
+            "attribute": "#f9e79f",
+            "cursor": "#f7d9d9",
+            "selection": "#2a332a",
+            "lineNumber": "#3f4a3f"
+        }
+    }
+]

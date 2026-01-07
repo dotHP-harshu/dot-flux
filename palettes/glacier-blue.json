@@ -1,0 +1,19 @@
+{
+    "name": "Glacier Blue",
+    "author": "dotHP",
+    "colors": {
+        "background": "#0f1a2a",
+        "text": "#d9e6f8",
+        "keyword": "#7db9ff",
+        "function": "#63d4ff",
+        "string": "#a2f7f7",
+        "comment": "#5c6b73",
+        "number": "#79c8f2",
+        "operator": "#63f2d6",
+        "variable": "#d9f7ff",
+        "attribute": "#f9e79f",
+        "cursor": "#d9f7ff",
+        "selection": "#1f2a3d",
+        "lineNumber": "#3f4a52"
+    }
+}

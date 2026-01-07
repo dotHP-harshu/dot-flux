@@ -1,0 +1,19 @@
+{
+    "name": "Earthy Green",
+    "author": "dotHP",
+    "colors": {
+        "background": "#0e1900",
+        "text": "#fefae0",
+        "keyword": "#606c38",
+        "function": "#dda15e",
+        "string": "#bc6c25",
+        "comment": "#7a845a",
+        "number": "#dda15e",
+        "operator": "#a3b18a",
+        "variable": "#fefae0",
+        "attribute": "#bc6c25",
+        "cursor": "#fefae0",
+        "selection": "#606c38",
+        "lineNumber": "#4a5a32"
+    }
+}

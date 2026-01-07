@@ -1,0 +1,19 @@
+{
+    "name": "Inferno Glow",
+    "author": "dotHP",
+    "colors": {
+        "background": "#1a0f0f",
+        "text": "#f8d9d9",
+        "keyword": "#ff7d7d",
+        "function": "#ff9a63",
+        "string": "#ffd37d",
+        "comment": "#5c4a4a",
+        "number": "#ffb86c",
+        "operator": "#ff9ac1",
+        "variable": "#ffe6d9",
+        "attribute": "#f9e79f",
+        "cursor": "#ffe6d9",
+        "selection": "#2a1f1f",
+        "lineNumber": "#3f2f2f"
+    }
+}

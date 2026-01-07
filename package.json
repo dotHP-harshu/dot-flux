@@ -1,0 +1,90 @@
+{
+    "name": "dotflux",
+    "displayName": "DotFlux Theme",
+    "description": "A dynamic, highly customizable theme engine for VS Code",
+    "version": "0.0.1",
+    "engines": {
+        "vscode": "^1.90.0"
+    },
+    "categories": [
+        "Themes"
+    ],
+    "activationEvents": [
+        "onStartupFinished"
+    ],
+    "main": "./out/extension.js",
+    "contributes": {
+        "themes": [
+            {
+                "label": "DotFlux",
+                "uiTheme": "vs-dark",
+                "path": "./themes/dotflux-color-theme.json"
+            }
+        ],
+        "configuration": {
+            "title": "DotFlux Theme",
+            "properties": {
+                "dotflux.activePalette": {
+                    "type": "string",
+                    "default": "Ocean Breeze",
+                    "description": "Select the active color palette.",
+                    "enum": [
+                        "Ocean Breeze",
+                        "Rustic Beige",
+                        "Cotton Candy",
+                        "Earthy Green",
+                        "Inferno Glow",
+                        "Glacier Blue",
+                        "Forest Glow",
+                        "Custom"
+                    ]
+                },
+                "dotflux.customPalettePath": {
+                    "type": "string",
+                    "default": "",
+                    "description": "Absolute path to a custom palette JSON file (when Active Palette is 'Custom')."
+                },
+                "dotflux.enableManualOverride": {
+                    "type": "boolean",
+                    "default": false,
+                    "description": "Enable to prioritize manual JSON overrides over UI settings."
+                },
+                "dotflux.cursor.color": {
+                    "type": "string",
+                    "default": "",
+                    "description": "Override cursor color (hex)."
+                },
+                "dotflux.ui.background": {
+                    "type": "string",
+                    "default": "",
+                    "description": "Override editor background color."
+                },
+                "dotflux.font.family": {
+                    "type": "string",
+                    "default": "",
+                    "description": "Font family override."
+                }
+            }
+        },
+        "commands": [
+            {
+                "command": "dotflux.importPalette",
+                "title": "DotFlux: Import Custom Palette"
+            },
+            {
+                "command": "dotflux.reset",
+                "title": "DotFlux: Reset to Default"
+            }
+        ]
+    },
+    "scripts": {
+        "vscode:prepublish": "npm run compile",
+        "compile": "tsc -p ./",
+        "watch": "tsc -watch -p ./"
+    },
+    "devDependencies": {
+        "@types/vscode": "^1.90.0",
+        "@types/node": "20.x",
+        "typescript": "^5.3.3"
+    }
+}

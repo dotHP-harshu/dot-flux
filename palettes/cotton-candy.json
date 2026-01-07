@@ -1,0 +1,19 @@
+{
+    "name": "Cotton Candy",
+    "author": "dotHP",
+    "colors": {
+        "background": "#170a1e",
+        "text": "#ffafcc",
+        "keyword": "#ffc8dd",
+        "function": "#a2d2ff",
+        "string": "#bde0fe",
+        "comment": "#8a7a8a",
+        "number": "#ffafcc",
+        "operator": "#a2d2ff",
+        "variable": "#ffc8dd",
+        "attribute": "#bde0fe",
+        "cursor": "#ffafcc",
+        "selection": "#bde0fe",
+        "lineNumber": "#9a8ca2"
+    }
+}

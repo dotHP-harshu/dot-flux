@@ -1,0 +1,19 @@
+{
+    "name": "Forest Glow",
+    "author": "dotHP",
+    "colors": {
+        "background": "#010e01",
+        "text": "#d9f0d9",
+        "keyword": "#9be79b",
+        "function": "#6bd4a3",
+        "string": "#a8f7a2",
+        "comment": "#5c6b5c",
+        "number": "#f2c879",
+        "operator": "#7be3d6",
+        "variable": "#f7d9d9",
+        "attribute": "#f9e79f",
+        "cursor": "#f7d9d9",
+        "selection": "#2a332a",
+        "lineNumber": "#3f4a3f"
+    }
+}
